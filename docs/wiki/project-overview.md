@@ -17,8 +17,10 @@ for Under-Canopy Plant Navigation.”**
   [arXiv:2607.07873](https://arxiv.org/abs/2607.07873), submitted on
   2026-07-08 with primary class cs.RO.
 - The work is associated with a pending provisional patent.
-- The conference location is Pittsburgh, Pennsylvania. Conference dates and
-  final proceedings metadata are not yet recorded.
+- The public [IROS 2026 proceedings paper](https://events.infovaya.com/uploads/documents/e5/52/232610-1326.pdf)
+  confirms the title, author order, venue, year, and pages 2634–2641 (verified
+  2026-12-04). Its first-page footer lists Pittsburgh, Pennsylvania, and
+  September 27–October 1, 2026. See [citation details](website-structure.md#citation).
 - The supplied manuscript and media have been author-cleared for public use.
 
 ## Publication Constraints

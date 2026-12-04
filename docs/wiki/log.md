@@ -4,6 +4,10 @@ Newest entries appear first.
 
 ## 2026-12-04
 
+- Drafted the default IROS 2026 proceedings citation, verified against the
+  public Infovaya PDF (pp. 2634–2641), while retaining arXiv for open access.
+  Preserved the citation key and protected STEMbot capitalization; omitted an
+  unverified DOI. Prepared on a separate branch for review.
 - Replaced the acceptance/location header with the author-requested “Nominated
   for IROS Best Paper Award on Agri-Robotics 2026” and linked the award name to
   the supplied IEEE Spectrum URL. Recorded that the destination covers 2022

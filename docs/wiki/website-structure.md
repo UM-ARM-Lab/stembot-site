@@ -13,7 +13,7 @@ The single-page site follows this order:
 7. Manifold-constrained motion planning
 8. Traversal capability videos
 9. Four autonomous plant experiments
-10. Citation status and publication TODOs
+10. Proceedings citation and acknowledgments
 
 The visual direction is a neutral IEEE-style research site with restrained
 Michigan blue, maize, and botanical-green accents.
@@ -64,7 +64,19 @@ assets under `static/media/`.
 - Funding and acknowledgment wording is author-provided and shown on the site:
   ONR Grant N00014-24-1-2036, NSF grants IIS-2113401 and IIS-2220876, and USDA
   NIFA National Robotics Initiative project award no. 2026-67021-46039.
-- arXiv links to [arXiv:2607.07873](https://arxiv.org/abs/2607.07873), and the
-  citation section shows the arXiv BibTeX as an interim citation.
 - No dataset-release link or patent-status wording is shown.
-- Final IROS BibTeX/proceedings metadata is not shown until available.
+
+## Citation
+
+- The default displayed and copied BibTeX is an IROS 2026 `@inproceedings`
+  entry, with pages `2634--2641`. Title, author order, venue, year, and page
+  range were verified against the public
+  [proceedings PDF](https://events.infovaya.com/uploads/documents/e5/52/232610-1326.pdf)
+  on 2026-12-04; the venue is printed on page 2634, and the final page is 2641.
+- The existing citation key is retained, and `{STEMbot}` is protected against
+  BibTeX title case conversion. No DOI is included because the supplied source
+  does not establish one.
+- The header, citation introduction, and BibTeX `url` retain
+  [arXiv:2607.07873](https://arxiv.org/abs/2607.07873) for open access.
+- The copy button reads `#bibtex` directly; no separate citation is maintained
+  in JavaScript.

@@ -663,6 +663,11 @@ a {
   width: 100%;
 }
 
+#citation .section-heading a {
+  color: var(--maize);
+  text-decoration: underline;
+}
+
 .citation-block {
   background: #0a1c2e;
   border: 1px solid rgba(255, 255, 255, 0.2);
