@@ -8,6 +8,11 @@ for Under-Canopy Plant Navigation.”**
 ## Known Status
 
 - The user reports that the paper was accepted to IROS 2026.
+- On 2026-12-04, the author approved the header wording “Nominated for IROS
+  Best Paper Award on Agri-Robotics 2026,” linking the award name to the supplied
+  [IEEE Spectrum award article](https://spectrum.ieee.org/robot-videos-iros-award-winners/iros-best-paper-award-on-agri-robotics-sponsored-by-yanmar).
+  That article covers the 2022 awards; the 2026 nomination is author-provided,
+  not independently verified by that link.
 - The arXiv preprint is live at
   [arXiv:2607.07873](https://arxiv.org/abs/2607.07873), submitted on
   2026-07-08 with primary class cs.RO.

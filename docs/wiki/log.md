@@ -2,6 +2,13 @@
 
 Newest entries appear first.
 
+## 2026-12-04
+
+- Replaced the acceptance/location header with the author-requested “Nominated
+  for IROS Best Paper Award on Agri-Robotics 2026” and linked the award name to
+  the supplied IEEE Spectrum URL. Recorded that the destination covers 2022
+  awards and is not verification of the author-provided 2026 nomination.
+
 ## 2026-07-13
 
 - Updated the public site to link to the live arXiv preprint,
